@@ -3238,7 +3238,7 @@ const WEDSTRIJDEN = [
    "https://inschrijven.nl/form/2026122051751"
   ],
   "notitie": "35e editie. Start/finish Meerpaalplein, De Rede 1. Starttijd halve marathon 11:00 (10 km onbekend). Prijzen niet gevonden.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "kerstloop-amstelveen-2026-12-27",
@@ -3317,7 +3317,7 @@ const WEDSTRIJDEN = [
    "https://www.viblopen.nl/inschrijven/"
   ],
   "notitie": "Ronden van 5 km rond de Maarsseveense Plassen, verhard en autovrij; pacers voor 10/15 km. Voorinschrijving t/m zaterdag 21:00 voor de loop. sf2run.nl noemt ook 20 km en halve marathon (niet bij organisator bevestigd).",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "de-onderlingen-oliebollenloop-2026-12-31",
@@ -3359,7 +3359,7 @@ const WEDSTRIJDEN = [
    "https://www.avantri.nl/wedstrijden/wedstrijden-avantri/oliebollenloop/"
   ],
   "notitie": "42e editie; inschrijving sluit 30 min voor start; start Opweg",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "sport-2000-bart-langedijk-oudejaarsloop-2026-12-31",
@@ -3396,7 +3396,7 @@ const WEDSTRIJDEN = [
    "https://www.noordkopatletiek.nl/"
   ],
   "notitie": "Door duinen en over strand; start FC Den Helder, Bremstraat 2d. Max 1000 deelnemers totaal. Status 'open' niet expliciet.",
-  "gecontroleerd": "2026-12-07"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "twiskemolenloop-december-editie-2026-12",
@@ -3492,7 +3492,7 @@ const WEDSTRIJDEN = [
    "https://inschrijven.nl/form/2027010200682-nl"
   ],
   "notitie": "38e editie, door Den Treek / Utrechtse Heuvelrug. Prijzen/starttijden niet vermeld. Geen restitutie.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "283ste-wintercup-lelystad-2027-01-03",
@@ -3529,7 +3529,7 @@ const WEDSTRIJDEN = [
    "https://avspiritlelystad.nl/2026/09/14/wintercup-seizoen-2026-2027-gaat-van-start/"
   ],
   "notitie": "Maandelijkse wintercompetitie (okt-mrt). Start/finish Sportpark Langezand, Sportparkweg 2. Online inschrijving 'tot vrijdag voor elke editie' (sluit = die vrijdag). Coordinaten benaderd.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "de-nieuwjaarsloop-leiden-2027-01-03",
@@ -3615,7 +3615,7 @@ const WEDSTRIJDEN = [
    "https://my.raceresult.com/377778/"
   ],
   "notitie": "Organisator: 'De volgende Snertloop is gepland op 3 januari 2027.' Afstanden en starttijden zijn van de editie 14 februari 2026 (uitgesteld van januari): 21,1 km 11:00, 10 km 11:15; afstanden 2027 nog niet bevestigd. Prijs niet gevonden.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "mundo-nieuwjaarsloop-2027-01-09",
@@ -3653,7 +3653,7 @@ const WEDSTRIJDEN = [
    "https://inschrijven.nl/form/2027010906239-nl"
   ],
   "notitie": "25e editie; 10 km KNAU-gecertificeerd; telt mee voor STARDGRL Grote Rivieren Loopcircuit",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "run2day-vlinderloop-2027-01-09",
@@ -3701,7 +3701,7 @@ const WEDSTRIJDEN = [
    "https://loopgroephouten.nl/vlinderloop-algemene-info/"
   ],
   "notitie": "Maandelijkse loop (seizoen sep-mei); alle afstanden starten 11:30. Start Jaagpad nabij Veerwagenweg. Prijs is voorinschrijving online.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "egmond-halve-marathon-2027-01-10",
@@ -3744,7 +3744,7 @@ const WEDSTRIJDEN = [
    "https://www.egmondhalvemarathon.nl/inschrijven"
   ],
   "notitie": "Halve marathon uitverkocht, kwart marathon nog open. Strand en duinen.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "flevo-fun-run-ronde-3-2027-01-10",
@@ -3783,7 +3783,7 @@ const WEDSTRIJDEN = [
    "https://www.tvz-zeewolde.nl/"
   ],
   "notitie": "ONZEKER: datum alleen bij aggregators (runphy, running.life/finishlijn), nog niet op organisatorsite bevestigd. Start bij RCN camping Zeewolde (coordinaten = plaatscentrum). Vorig seizoen start 5/10 km 10:30. ",
-  "gecontroleerd": "2026-12-07"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "de-knikker-zegerplasloop-2027-01-17",
@@ -3832,7 +3832,7 @@ const WEDSTRIJDEN = [
    "https://www.aav36.nl/zegerplasloop"
   ],
   "notitie": "Organisatorsite blokkeert fetch (robots.txt); datum/afstanden alleen via runphy.nl/running.life; winterserie Zegerplas",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "goedhart-drechtloop-2027-01-17",
@@ -3917,7 +3917,7 @@ const WEDSTRIJDEN = [
    "https://www.avwaterweg.nl/index.php?page=Halve_van_Maassluis&sid=9"
   ],
   "notitie": "Voorinschrijving opent 31 okt 12:00, t/m 15 jan of tot 1200 deelnemers; start/finish atletiekbaan AVW, Albert Schweitzerdreef 471",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "vondelparkloop-2027-01-17",
@@ -3953,7 +3953,7 @@ const WEDSTRIJDEN = [
    "https://vondelparkloop.nl/"
   ],
   "notitie": "Organisator: volgende editie zondag 17 januari 2027. Inschrijving nog niet geopend/onbekend; 10 km volgens bedrijvenloop-vermelding, niet nader geverifieerd.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "halve-marathon-zoetermeer-2027-01-24",
@@ -4032,7 +4032,7 @@ const WEDSTRIJDEN = [
    "https://inschrijven.nl/form/2027013102911-nl"
   ],
   "notitie": "Trainingsloop (geen officiële wedstrijd). Start Onze Lieve Vrouwetoren Amersfoort; tweede HM-variant start 11:00 bij de Dom in Utrecht. Ook marathon.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "hubo-kaagloop-2027-01-31",
@@ -4118,7 +4118,7 @@ const WEDSTRIJDEN = [
    "https://uithoornsmooiste.nl/"
   ],
   "notitie": "43e editie. Sportpark De Randhoorn, Randhoornweg 100. Deel van Zorg en Zekerheid Circuit.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "driedorpenloop-dronten-2027-01",
@@ -4365,7 +4365,7 @@ const WEDSTRIJDEN = [
    "https://avspiritlelystad.nl/2026/09/14/wintercup-seizoen-2026-2027-gaat-van-start/"
   ],
   "notitie": "Maandelijkse wintercompetitie (okt-mrt). Start/finish Sportpark Langezand, Sportparkweg 2. Online inschrijving 'tot vrijdag voor elke editie' (sluit = die vrijdag). Coordinaten benaderd.",
-  "gecontroleerd": "2026-12-14"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "groenehartloop-2027-02-07",
@@ -4450,7 +4450,7 @@ const WEDSTRIJDEN = [
    "https://runphy.nl/events/polderrun/2027-02-13"
   ],
   "notitie": "Site: 'Save the date' 13 feb 2027; afstanden (3,5/7/10 EM) op site mogelijk nog van 2026; deel van Stard Grote Rivieren Loopcircuit",
-  "gecontroleerd": "2026-10-01"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "run2day-vlinderloop-2027-02-13",
@@ -4498,7 +4498,7 @@ const WEDSTRIJDEN = [
    "https://loopgroephouten.nl/vlinderloop-algemene-info/"
   ],
   "notitie": "Maandelijkse loop (seizoen sep-mei); alle afstanden starten 11:30. Start Jaagpad nabij Veerwagenweg. Prijs is voorinschrijving online.",
-  "gecontroleerd": "2026-10-01"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "flevo-fun-run-ronde-4-2027-02-14",
@@ -4565,7 +4565,7 @@ const WEDSTRIJDEN = [
    }
   ],
   "inschrijving": {
-   "status": "open",
+   "status": "vol",
    "opent": null,
    "sluit": null,
    "platform": "atleta.cc",
@@ -4575,10 +4575,11 @@ const WEDSTRIJDEN = [
   "maxDeelnemers": null,
   "organisator": "Le Champion",
   "bronnen": [
-   "https://www.groetuitschoorlrun.nl/inschrijven"
+   "https://www.groetuitschoorlrun.nl/inschrijven",
+   "https://www.groetuitschoorlrun.nl/"
   ],
   "notitie": "10 km nog open; 21,1 km (en 30 km) uitverkocht. Schoorlse Duinen.",
-  "gecontroleerd": "2026-10-01"
+  "gecontroleerd": "2026-12-21"
  },
  {
   "id": "keukenstudio-allround-bosdijkloop-2027-02-14",
